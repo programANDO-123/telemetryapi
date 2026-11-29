@@ -197,8 +197,10 @@ cat > artifacts/m09-verify.json <<EOF
 EOF
 
 if [ "$status" != "passed" ] || [ "$restore_status" != "ok" ] || [ "$bench_status" != "ok" ]; then
-  echo "M09 verification failed" >&2
+  echo "M13 verification failed" >&2
   exit 1
 fi
 
-echo "M09 verification passed"
+echo "Running M13 operational drill..."
+bash scripts/run_operational_drill.sh
+echo "M13 verification passed"
