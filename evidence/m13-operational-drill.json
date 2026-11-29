@@ -1,0 +1,20 @@
+{
+  "milestone": "m13-operational-drill",
+  "commit": "PENDING_TAG",
+  "commands": [
+    "make setup",
+    "make verify"
+  ],
+  "results": {
+    "load": "pending",
+    "recovery": "pending",
+    "security": "pending",
+    "tests": "pending"
+  },
+  "assumptions": [
+    "Pendiente"
+  ],
+  "limitations": [
+    "Pendiente"
+  ]
+}
