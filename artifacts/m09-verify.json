@@ -1,8 +1,8 @@
 {
   "command": "make verify",
   "status": "passed",
-  "tests": "Tests run: 49, Failures: 0, Errors: 0, Skipped: 0",
+  "tests": "Tests run: 53, Failures: 0, Errors: 0, Skipped: 0",
   "restore": "ok",
   "benchmarkStatus": "ok",
-  "benchmark": {"sample":20,"fixtures":10000,"environment":"docker-compose local","offset":{"p50":6,"p95":11},"cursor":{"p50":2,"p95":3}}
+  "benchmark": {"sample":20,"fixtures":10000,"environment":"docker-compose local","offset":{"p50":12,"p95":25},"cursor":{"p50":3,"p95":4}}
 }
