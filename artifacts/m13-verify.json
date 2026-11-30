@@ -1,0 +1,12 @@
+{
+  "command": "make verify",
+  "status": "passed",
+  "load": {"sample":20,"fixtures":10000,"environment":"docker-compose local","offset":{"p50":8,"p95":13},"cursor":{"p50":3,"p95":4}},
+  "recovery": {
+    "rto_seconds": 1,
+    "status": "passed"
+  },
+  "security": {
+    "unauthorized_write_blocked": "passed"
+  }
+}
